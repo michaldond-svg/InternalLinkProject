@@ -1,0 +1,23 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="uniGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ec4899;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#db2777;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="100" fill="url(#uniGrad)"/>
+  <ellipse cx="100" cy="85" rx="45" ry="50" fill="#ffffff" opacity="0.95"/>
+  <path d="M 100 40 L 95 60 L 105 60 Z" fill="#fbbf24"/>
+  <path d="M 100 40 L 97 50 L 103 50 Z" fill="#f59e0b"/>
+  <path d="M 60 70 Q 50 50 55 40" stroke="#ec4899" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M 70 75 Q 60 55 65 45" stroke="#f472b6" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M 130 75 Q 140 55 135 45" stroke="#ec4899" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M 140 70 Q 150 50 145 40" stroke="#f472b6" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <ellipse cx="88" cy="80" rx="8" ry="12" fill="#1e293b"/>
+  <ellipse cx="112" cy="80" rx="8" ry="12" fill="#1e293b"/>
+  <circle cx="90" cy="78" r="3" fill="#ffffff"/>
+  <circle cx="114" cy="78" r="3" fill="#ffffff"/>
+  <ellipse cx="100" cy="95" rx="5" ry="4" fill="#ec4899"/>
+  <path d="M 80 65 L 85 50 L 90 65 Z" fill="#ffffff" opacity="0.95"/>
+  <path d="M 110 65 L 115 50 L 120 65 Z" fill="#ffffff" opacity="0.95"/>
+</svg>

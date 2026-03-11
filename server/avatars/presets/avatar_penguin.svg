@@ -1,0 +1,21 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pengGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="100" fill="url(#pengGrad)"/>
+  <ellipse cx="100" cy="110" rx="45" ry="65" fill="#ffffff" opacity="0.95"/>
+  <ellipse cx="100" cy="120" rx="30" ry="50" fill="#f1f5f9"/>
+  <circle cx="100" cy="65" r="40" fill="#1e293b"/>
+  <circle cx="88" cy="60" r="8" fill="#ffffff"/>
+  <circle cx="112" cy="60" r="8" fill="#ffffff"/>
+  <circle cx="90" cy="58" r="4" fill="#1e293b"/>
+  <circle cx="114" cy="58" r="4" fill="#1e293b"/>
+  <path d="M 100 70 L 92 78 L 108 78 Z" fill="#f97316"/>
+  <ellipse cx="60" cy="110" rx="12" ry="35" fill="#1e293b"/>
+  <ellipse cx="140" cy="110" rx="12" ry="35" fill="#1e293b"/>
+  <ellipse cx="85" cy="170" rx="12" ry="8" fill="#f97316"/>
+  <ellipse cx="115" cy="170" rx="12" ry="8" fill="#f97316"/>
+</svg>

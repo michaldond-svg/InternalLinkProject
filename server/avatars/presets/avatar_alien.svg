@@ -1,0 +1,19 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="alienGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#22c55e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16a34a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="100" fill="url(#alienGrad)"/>
+  <ellipse cx="100" cy="90" rx="50" ry="65" fill="#ffffff" opacity="0.95"/>
+  <ellipse cx="85" cy="75" rx="18" ry="25" fill="#1e293b"/>
+  <ellipse cx="115" cy="75" rx="18" ry="25" fill="#1e293b"/>
+  <ellipse cx="88" cy="72" rx="8" ry="12" fill="#22c55e"/>
+  <ellipse cx="118" cy="72" rx="8" ry="12" fill="#22c55e"/>
+  <circle cx="90" cy="70" r="4" fill="#ffffff"/>
+  <circle cx="120" cy="70" r="4" fill="#ffffff"/>
+  <ellipse cx="100" cy="105" rx="8" ry="4" fill="#1e293b"/>
+  <line x1="100" y1="30" x2="100" y2="50" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="100" cy="25" r="8" fill="#fbbf24"/>
+</svg>

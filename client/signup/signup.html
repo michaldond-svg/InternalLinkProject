@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InternalLink - Sign Up</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+    <div class="signup-container">
+        <div class="signup-card">
+            <div class="brand-logo">
+                <h2>InternalLink</h2>
+            </div>
+            <div class="signup-header">
+                <h1>Create Account</h1>
+                <p>Sign up to get started with InternalLink.</p>
+            </div>
+            
+            <div id="errorMessage" class="error-message" role="alert" aria-live="polite"></div>
+            
+            <form id="signupForm" novalidate>
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input 
+                        type="text" 
+                        id="username" 
+                        name="username" 
+                        required 
+                        autocomplete="username"
+                        placeholder="Choose a username"
+                        aria-required="true"
+                        aria-invalid="false"
+                        aria-describedby="username-error"
+                    >
+                    <div id="username-error" class="field-error" role="alert" aria-live="polite"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        required 
+                        autocomplete="new-password"
+                        placeholder="Create a password"
+                        aria-required="true"
+                        aria-invalid="false"
+                        aria-describedby="password-error"
+                    >
+                    <div id="password-error" class="field-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input 
+                        type="password" 
+                        id="confirmPassword" 
+                        name="confirmPassword" 
+                        required 
+                        autocomplete="new-password"
+                        placeholder="Confirm your password"
+                        aria-required="true"
+                        aria-invalid="false"
+                        aria-describedby="confirmPassword-error"
+                    >
+                    <div id="confirmPassword-error" class="field-error" role="alert" aria-live="polite"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="invitationCode">Room Invitation Code</label>
+                    <input 
+                        type="text" 
+                        id="invitationCode" 
+                        name="invitationCode"
+                        required
+                        autocomplete="off"
+                        placeholder="Enter invitation code to join a room"
+                        aria-required="true"
+                        aria-invalid="false"
+                        aria-describedby="invitationCode-error invitationCode-success"
+                    >
+                    <div id="invitationCode-error" class="field-error" role="alert" aria-live="polite"></div>
+                    <div id="invitationCode-success" class="field-success" role="status" aria-live="polite"></div>
+                </div>
+                
+                <button type="submit" class="btn-signup" id="signupBtn" aria-label="Create your account">
+                    Sign Up
+                </button>
+            </form>
+
+            <div class="privacy-note">
+                <p>Your information is secure and protected.</p>
+            </div>
+
+            <div class="account-help">
+                <p>Already have an account? <a href="../login/login.html">Log in</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="signup.js"></script>
+</body>
+</html>
+

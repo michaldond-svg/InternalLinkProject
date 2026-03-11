@@ -1,0 +1,21 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bearGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a855f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9333ea;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="100" fill="url(#bearGrad)"/>
+  <circle cx="100" cy="90" r="55" fill="#ffffff" opacity="0.95"/>
+  <circle cx="70" cy="60" r="20" fill="#ffffff" opacity="0.95"/>
+  <circle cx="130" cy="60" r="20" fill="#ffffff" opacity="0.95"/>
+  <circle cx="72" cy="58" r="12" fill="#a855f7"/>
+  <circle cx="128" cy="58" r="12" fill="#a855f7"/>
+  <circle cx="88" cy="85" r="10" fill="#1e293b"/>
+  <circle cx="112" cy="85" r="10" fill="#1e293b"/>
+  <circle cx="90" cy="83" r="4" fill="#ffffff"/>
+  <circle cx="114" cy="83" r="4" fill="#ffffff"/>
+  <ellipse cx="100" cy="100" rx="8" ry="6" fill="#1e293b"/>
+  <path d="M 100 105 Q 95 112 90 108" stroke="#1e293b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M 100 105 Q 105 112 110 108" stroke="#1e293b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>

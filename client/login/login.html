@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InternalLink - Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <div class="brand-logo">
+                <h2>InternalLink</h2>
+            </div>
+            <div class="login-header">
+                <h1>Welcome Back</h1>
+                <p>Sign in to your account to continue.</p>
+            </div>
+            
+            <div id="errorMessage" class="error-message" role="alert" aria-live="polite"></div>
+            
+            <form id="loginForm" novalidate>
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input 
+                        type="text" 
+                        id="username" 
+                        name="username" 
+                        required 
+                        autocomplete="username"
+                        placeholder="Enter your username"
+                        aria-required="true"
+                        aria-invalid="false"
+                        aria-describedby="username-error"
+                    >
+                    <div id="username-error" class="field-error" role="alert" aria-live="polite"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        required 
+                        autocomplete="current-password"
+                        placeholder="Enter your password"
+                        aria-required="true"
+                        aria-invalid="false"
+                        aria-describedby="password-error"
+                    >
+                    <div id="password-error" class="field-error" role="alert" aria-live="polite"></div>
+                </div>
+                
+                <button type="submit" class="btn-login" id="loginBtn" aria-label="Log in to your account">
+                    Log in
+                </button>
+            </form>
+
+            <div class="privacy-note">
+                <p>Your information is secure and protected.</p>
+            </div>
+
+            <div class="account-help">
+                <p>Don't have an account? <a href="../signup/signup.html">Sign up</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
+

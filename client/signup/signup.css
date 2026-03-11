@@ -1,0 +1,530 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    overscroll-behavior: none;
+    -webkit-overflow-scrolling: auto;
+}
+
+html {
+    position: fixed;
+    touch-action: manipulation;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 25%, #334155 50%, #475569 75%, #64748b 100%);
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 20% 30%, rgba(14, 165, 233, 0.15) 0%, transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(59, 130, 246, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 50% 50%, rgba(6, 182, 212, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.signup-container {
+    width: 100%;
+    max-width: 440px;
+    max-height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    position: relative;
+    z-index: 1;
+    /* Hide scrollbar but allow scroll if needed on very small screens */
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.signup-container::-webkit-scrollbar {
+    display: none;
+}
+
+.signup-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 52px 44px;
+    border-radius: 20px;
+    box-shadow: 
+        0 25px 80px rgba(0, 0, 0, 0.4),
+        0 0 0 1px rgba(255, 255, 255, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    width: 100%;
+    backdrop-filter: blur(30px);
+    animation: fadeInUp 0.6s ease-out;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+}
+
+.signup-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #06b6d4 0%, #3b82f6 50%, #0ea5e9 100%);
+    border-radius: 20px 20px 0 0;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.brand-logo {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.brand-logo h2 {
+    color: #0f172a;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 50%, #0ea5e9 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin: 0;
+    position: relative;
+    display: inline-block;
+}
+
+.brand-logo h2::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #06b6d4 0%, #3b82f6 50%, #0ea5e9 100%);
+    border-radius: 2px;
+    opacity: 0.3;
+}
+
+.signup-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.signup-header h1 {
+    color: #1e293b;
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    letter-spacing: -0.3px;
+}
+
+.signup-header p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+.error-message {
+    background: #fef2f2;
+    color: #dc2626;
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 28px;
+    font-size: 14px;
+    display: none;
+    border: 1px solid #fecaca;
+    line-height: 1.5;
+}
+
+.error-message:empty {
+    display: none !important;
+}
+
+.error-message.show:not(:empty) {
+    display: block;
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.form-group {
+    width: 100%;
+    margin-bottom: 26px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    color: #334155;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.2px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px 18px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: all 0.25s ease;
+    background: #ffffff;
+    color: #1e293b;
+}
+
+.form-group input::placeholder {
+    color: #94a3b8;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #06b6d4;
+    box-shadow: 0 0 0 4px rgba(6, 182, 212, 0.12);
+    background: #f8fafc;
+}
+
+.form-group input:focus-visible {
+    outline: 2px solid #06b6d4;
+    outline-offset: 2px;
+}
+
+.form-group input.error {
+    border-color: #ef4444;
+    background: #fef2f2;
+}
+
+.form-group input.error:focus {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.12);
+}
+
+.field-error {
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 8px;
+    display: none;
+    font-weight: 500;
+}
+
+.field-error.show {
+    display: block;
+    animation: fadeIn 0.2s ease-out;
+}
+
+.field-success {
+    color: #16a34a;
+    font-size: 13px;
+    margin-top: 8px;
+    display: none;
+    font-weight: 500;
+}
+
+.field-success.show {
+    display: block;
+    animation: fadeIn 0.2s ease-out;
+}
+
+.optional-label {
+    color: #94a3b8;
+    font-weight: 400;
+    font-size: 12px;
+}
+
+.form-group input.success {
+    border-color: #22c55e;
+    background: #f0fdf4;
+}
+
+.form-group input.success:focus {
+    border-color: #22c55e;
+    box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.12);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.btn-signup {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 50%, #0ea5e9 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 8px;
+    letter-spacing: 0.3px;
+    box-shadow: 0 4px 20px rgba(6, 182, 212, 0.35);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-signup::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn-signup:hover:not(:disabled)::before {
+    left: 100%;
+}
+
+.btn-signup:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 28px rgba(6, 182, 212, 0.45);
+    background: linear-gradient(135deg, #0891b2 0%, #2563eb 50%, #0284c7 100%);
+}
+
+.btn-signup:active:not(:disabled) {
+    transform: translateY(0);
+    box-shadow: 0 2px 16px rgba(6, 182, 212, 0.3);
+}
+
+.btn-signup:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.btn-signup:focus-visible {
+    outline: 2px solid #06b6d4;
+    outline-offset: 2px;
+}
+
+.privacy-note {
+    text-align: center;
+    margin-top: 28px;
+    padding-top: 28px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.privacy-note p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.account-help {
+    text-align: center;
+    margin-top: 22px;
+}
+
+.account-help p {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.account-help p a {
+    color: #06b6d4;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.account-help p a:hover {
+    color: #0891b2;
+    text-decoration: underline;
+}
+
+/* Tablet and small desktop */
+@media (max-width: 480px) {
+    .signup-card {
+        padding: 40px 32px;
+    }
+
+    .brand-logo h2 {
+        font-size: 24px;
+    }
+
+    .signup-header h1 {
+        font-size: 24px;
+    }
+
+    .signup-header p {
+        font-size: 13px;
+    }
+}
+
+/* iPhone 16 Pro Max and similar large phones (430px) */
+@media (max-width: 430px) {
+    body {
+        padding: 16px;
+        /* Safe area for notched devices */
+        padding-top: max(16px, env(safe-area-inset-top));
+        padding-bottom: max(16px, env(safe-area-inset-bottom));
+        padding-left: max(16px, env(safe-area-inset-left));
+        padding-right: max(16px, env(safe-area-inset-right));
+    }
+
+    .signup-card {
+        padding: 32px 24px;
+        border-radius: 16px;
+    }
+
+    .brand-logo h2 {
+        font-size: 22px;
+    }
+
+    .signup-header {
+        margin-bottom: 32px;
+    }
+
+    .signup-header h1 {
+        font-size: 22px;
+        margin-bottom: 8px;
+    }
+
+    .signup-header p {
+        font-size: 14px;
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    .form-group label {
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+
+    .form-group input {
+        padding: 14px 16px;
+        font-size: 16px; /* Prevents iOS zoom on focus */
+        border-radius: 10px;
+        /* Ensure minimum touch target height of 44px */
+        min-height: 48px;
+    }
+
+    .btn-signup {
+        padding: 16px;
+        font-size: 16px;
+        border-radius: 10px;
+        /* Ensure minimum touch target height of 44px */
+        min-height: 50px;
+    }
+
+    .error-message {
+        padding: 12px 14px;
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .privacy-note {
+        margin-top: 24px;
+        padding-top: 24px;
+    }
+
+    .privacy-note p {
+        font-size: 13px;
+    }
+
+    .account-help {
+        margin-top: 18px;
+    }
+
+    .account-help p {
+        font-size: 14px;
+    }
+
+    .account-help p a {
+        /* Larger touch target for links */
+        display: inline-block;
+        padding: 4px 0;
+    }
+}
+
+/* iPhone SE and smaller phones (375px and below) */
+@media (max-width: 375px) {
+    body {
+        padding: 12px;
+        padding-top: max(12px, env(safe-area-inset-top));
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+    }
+
+    .signup-card {
+        padding: 28px 20px;
+    }
+
+    .brand-logo h2 {
+        font-size: 20px;
+    }
+
+    .signup-header {
+        margin-bottom: 28px;
+    }
+
+    .signup-header h1 {
+        font-size: 20px;
+    }
+
+    .form-group {
+        margin-bottom: 18px;
+    }
+
+    .form-group input {
+        padding: 12px 14px;
+    }
+
+    .btn-signup {
+        padding: 14px;
+    }
+
+    .privacy-note {
+        margin-top: 20px;
+        padding-top: 20px;
+    }
+
+    .account-help {
+        margin-top: 16px;
+    }
+}
+
